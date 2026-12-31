@@ -1,0 +1,15 @@
+rows:
+  - name: Ifeoma Orji
+    email_address: cassdy18@gmail.com
+    subscription_status: active
+    email_frequency: daily
+
+  - name: Joy Nwabueze
+    email_address: joynwabueze91@gmail.com
+    subscription_status: active
+    email_frequency: daily
+
+  - name: Mfon Ekpo
+    email_address: mfonekpo34@gmail.com
+    subscription_status: active
+    email_frequency: daily
