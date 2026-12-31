@@ -1,0 +1,10 @@
+database: mindfuel_db
+schema: fitness
+
+table: 
+  table_name: users
+  columns:
+    name: VARCHAR(50) NOT NULL 
+    email_address: VARCHAR(100) NOT NULL UNIQUE
+    subscription_status: VARCHAR(20)
+    email_frequency: VARCHAR(20)
